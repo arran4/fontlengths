@@ -1,0 +1,14 @@
+-- config.json --
+{
+  "license": "BSD-3-Clause",
+  "targets": {
+    "cask": {},
+    "arch": {},
+    "nix": {},
+    "ebuild-binary": {
+      "category": "media-gfx"
+    }
+  }
+}
+-- adoption-blockers.txt --
+Discover generate-font-length from GoReleaser; choose ARM variant safely and verify font/runtime dependencies. Add draft attachment to existing release graph and retire legacy tap writer after receiver handover.
